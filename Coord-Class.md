@@ -1,4 +1,3 @@
-# Coord Class
 ### Attributes
 ```java
 private double x; //Represents the x value on the coordinate plane
